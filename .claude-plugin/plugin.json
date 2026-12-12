@@ -1,0 +1,26 @@
+{
+  "name": "landosaur",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for Landosaur (landosaur-mcp v1.15.0, 11 live tools): search official public-agency land offerings and direct listings by state, price, acreage, or polygon; run federal GIS Parcel X-Ray checks; query USDA/FHFA land price benchmarks via the Land Atlas; and prepare or revise shared private land listing drafts.",
+  "author": {
+    "name": "Landosaur",
+    "email": "hello@landosaur.com",
+    "url": "https://landosaur.com"
+  },
+  "homepage": "https://landosaur.com",
+  "repository": "https://github.com/FlicLabs/landosaur-mcp",
+  "privacyPolicyUrl": "https://github.com/FlicLabs/landosaur-mcp/blob/main/SECURITY.md",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "real-estate",
+    "land",
+    "gis",
+    "parcels",
+    "tax-sales",
+    "usda",
+    "valuation",
+    "streamable-http"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "landosaur",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for Landosaur (landosaur-mcp v1.15.0, 11 live tools): search official public-agency land offerings and direct listings by state, price, acreage, or polygon; run federal GIS Parcel X-Ray checks; query USDA/FHFA land price benchmarks via the Land Atlas; and prepare or revise shared private land listing drafts.",
+  "author": {
+    "name": "Landosaur",
+    "url": "https://landosaur.com"
+  },
+  "homepage": "https://landosaur.com",
+  "repository": "https://github.com/FlicLabs/landosaur-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "real-estate",
+    "land",
+    "gis",
+    "parcels",
+    "tax-sales",
+    "usda",
+    "valuation",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Landosaur",
+    "shortDescription": "Search public-agency land listings, Parcel X-Ray & USDA prices",
+    "longDescription": "Zero-auth Streamable HTTP MCP server for Landosaur (landosaur-mcp v1.15.0, 11 live tools): search official public-agency land offerings and direct listings by state, price, acreage, or polygon; run federal GIS Parcel X-Ray checks; query USDA/FHFA land price benchmarks via the Land Atlas; and prepare or revise shared private land listing drafts.",
+    "developerName": "Landosaur",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://landosaur.com",
+    "supportURL": "https://landosaur.com/llms.txt",
+    "privacyPolicyURL": "https://github.com/FlicLabs/landosaur-mcp/blob/main/SECURITY.md",
+    "defaultPrompt": [
+      "Search official public-agency land listings under $25,000 with at least 5 acres via Landosaur.",
+      "Run a federal Parcel X-Ray check on coordinates for flood zones, wetlands, soils, and utility rates.",
+      "Pull Land Atlas benchmarks and active public-agency land supply for Texas or Arizona."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#15803D"
+  }
+}

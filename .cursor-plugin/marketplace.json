@@ -1,0 +1,17 @@
+{
+  "name": "landosaur",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@landosaur.com"
+  },
+  "metadata": {
+    "description": "Official Landosaur Cursor plugin marketplace: Zero-auth land MCP: search public-agency parcels, federal Parcel X-Ray & USDA land benchmarks."
+  },
+  "plugins": [
+    {
+      "name": "landosaur",
+      "source": ".",
+      "description": "Zero-auth Streamable HTTP MCP server for Landosaur (landosaur-mcp v1.15.0, 11 live tools): search official public-agency land offerings and direct listings by state, price, acreage, or polygon; run federal GIS Parcel X-Ray checks; query USDA/FHFA land price benchmarks via the Land Atlas; and prepare or revise shared private land listing drafts."
+    }
+  ]
+}
