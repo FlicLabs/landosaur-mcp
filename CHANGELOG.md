@@ -2,6 +2,12 @@
 
 All notable changes to `FlicLabs/landosaur-mcp` are documented in this file.
 
+## [1.16.0] - 2026-12-18
+
+- Added `get_land_report_pricing` for the one-time $20 parcel report. Checkout stays on Landosaur and Stripe.
+- Limited the size and frequency of remote requests, including parcel lookups and changes to shared drafts.
+- Explained who can use shared links and when to get the landowner’s approval.
+
 ## [1.0.0] - 2026-12-12
 
 ### Added

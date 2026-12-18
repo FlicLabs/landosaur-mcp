@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "landosaur",
-  "version": "1.0.0",
-  "description": "Zero-auth Streamable HTTP MCP server for Landosaur (landosaur-mcp v1.15.0, 11 live tools): search official public-agency land offerings and direct listings by state, price, acreage, or polygon; run federal GIS Parcel X-Ray checks; query USDA/FHFA land price benchmarks via the Land Atlas; and prepare or revise shared private land listing drafts.",
+  "version": "1.16.0",
+  "description": "Search land, check parcels, compare benchmarks and draft listings for free. Anyone with a shared link can edit the draft. Get the landowner’s approval before sharing or saving. Get a link to Landosaur’s optional $20 parcel report. Pay once through Stripe on the website.",
   "author": {
     "name": "Landosaur",
     "email": "hello@landosaur.com",

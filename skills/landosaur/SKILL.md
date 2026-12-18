@@ -1,17 +1,17 @@
 ---
 name: landosaur
 description: >-
-  Zero-auth Streamable HTTP MCP server for Landosaur (landosaur-mcp v1.15.0, 11 live tools): search official public-agency land offerings and direct listings by state, price, acreage, or polygon; run federal GIS Parcel X-Ray checks; query USDA/FHFA land price benchmarks via the Land Atlas; and prepare or revise shared private land listing drafts.
+  Search land, check parcels, compare benchmarks and draft listings for free. Anyone with a shared link can edit the draft. Get the landowner’s approval before sharing or saving. Get a link to Landosaur’s optional $20 parcel report. Pay once through Stripe on the website.
 license: MIT
 compatibility: Streamable HTTP MCP client (https://landosaur.com/api/mcp/)
 metadata:
   author: FlicLabs / Landosaur
-  version: "1.0.0"
+  version: "1.16.0"
   homepage: https://landosaur.com
   repository: https://github.com/FlicLabs/landosaur-mcp
 ---
 
-# Landosaur MCP Server (`landosaur-mcp` v1.15.0)
+# Landosaur MCP Server (`landosaur-mcp` v1.16.0)
 
 Use this skill whenever the user needs capabilities provided by **Landosaur** via its live Streamable HTTP Model Context Protocol (MCP) server.
 
@@ -27,7 +27,7 @@ Authentication: **Zero-auth** (no API key or account required).
 claude mcp add --transport http landosaur https://landosaur.com/api/mcp/
 ```
 
-## 2. Live MCP Tools (11 Verified Tools)
+## 2. Live MCP Tools (12 Verified Tools)
 
 | Tool | Parameters (`*` required) | Description |
 | --- | --- | --- |
@@ -42,6 +42,7 @@ claude mcp add --transport http landosaur https://landosaur.com/api/mcp/
 | `search_land` | `q`, `country`, `state`, `mode`, `currency`, `min_price`, +8 more | Search by country, price, acreage, jurisdiction, keyword, or drawn polygon. Default country US uses USD. Other markets include AU (AUD), BE (EUR), CA (CAD), GB (GBP), CZ (CZK)… |
 | `parcel_xray` | `lat`, `lon`, `q`, `precision`, `layer`, `county_fips` | Check federal parcel data by coordinates or U.S. place. For electric utility rates alone, set layer to utility and supply the five-digit county_fips. |
 | `get_land_atlas` | `state`, `include_counties` | Get land benchmarks and active public-agency supply at query time, optionally filtered by two-letter state. Published price summaries are dated snapshots. |
+| `get_land_report_pricing` | None | Get a link for the optional $20 parcel report. The buyer reviews the total and pays on the website. |
 
 ## 3. Recommended Workflows
 
@@ -50,6 +51,10 @@ claude mcp add --transport http landosaur https://landosaur.com/api/mcp/
 3. Pull Land Atlas benchmarks and active public-agency land supply for Texas or Arizona.
 
 ## 4. Guardrails
+
+Search land, check parcels, compare benchmarks and draft listings for free. You must get the landowner’s approval before creating a share link, saving edits or sending a draft to an agent. Anyone with the link can read and edit the draft.
+
+Call `get_land_report_pricing` with no arguments for a link to Landosaur’s optional $20 parcel report. Enter parcel and contact details on Landosaur, review the total and pay once through Stripe. No closing fee or subscription. The remote MCP server can’t order reports, charge cards or publish listings.
 
 - Call the live MCP tools directly rather than guessing or fabricating responses.
 - Verify required parameters against the live tool schema before invoking state-changing tools.

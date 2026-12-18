@@ -2,10 +2,12 @@
 
 [![FlicLabs/landosaur-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/landosaur-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/landosaur-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-landosaur--mcp-111827)](https://skills.sh/fliclabs/landosaur-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Flandosaur-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=landosaur) [![Validate Manifests & Skills](https://github.com/FlicLabs/landosaur-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/landosaur-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Zero-auth Streamable HTTP MCP server for Landosaur (landosaur-mcp v1.15.0, 11 live tools): search official public-agency land offerings and direct listings by state, price, acreage, or polygon; run federal GIS Parcel X-Ray checks; query USDA/FHFA land price benchmarks via the Land Atlas; and prepare or revise shared private land listing drafts.
+Search land, check parcels, compare benchmarks and draft listings for free. You must get the landowner’s approval before creating a share link, saving edits or sending a draft to an agent. Anyone with the link can read and edit the draft.
+
+Call `get_land_report_pricing` with no arguments for a link to Landosaur’s optional $20 parcel report. Enter parcel and contact details on Landosaur, review the total and pay once through Stripe. No closing fee or subscription. The remote MCP server can’t order reports, charge cards or publish listings.
 
 - **Remote MCP Endpoint:** `https://landosaur.com/api/mcp/`
-- **Live Server Info:** `landosaur-mcp` `v1.15.0` (11 verified live tools)
+- **Live Server Info:** `landosaur-mcp` `v1.16.0` (12 verified live tools)
 - **Official MCP Registry:** `io.github.FlicLabs/landosaur`
 - **Website & Documentation:** [https://landosaur.com](https://landosaur.com)
 - **Privacy & Security:** [https://github.com/FlicLabs/landosaur-mcp/blob/main/SECURITY.md](https://github.com/FlicLabs/landosaur-mcp/blob/main/SECURITY.md) · [SECURITY.md](./SECURITY.md)
@@ -197,9 +199,9 @@ Add to `~/.gemini/config/mcp_config.json`:
 
 ---
 
-## Verified Live MCP Tools (11 Tools)
+## Verified Live MCP Tools (12 Tools)
 
-Documented directly from live `POST https://landosaur.com/api/mcp/` JSON-RPC `tools/list` (`landosaur-mcp` v1.15.0):
+Documented directly from live `POST https://landosaur.com/api/mcp/` JSON-RPC `tools/list` (`landosaur-mcp` v1.16.0):
 
 | Tool | Parameters (`*` required) | Description |
 | --- | --- | --- |
@@ -214,6 +216,7 @@ Documented directly from live `POST https://landosaur.com/api/mcp/` JSON-RPC `to
 | `search_land` | `q`, `country`, `state`, `mode`, `currency`, `min_price`, +8 more | Search by country, price, acreage, jurisdiction, keyword, or drawn polygon. Default country US uses USD. Other markets include AU (AUD), BE (EUR), CA (CAD), GB (GBP), CZ (CZK), DE (EUR)… |
 | `parcel_xray` | `lat`, `lon`, `q`, `precision`, `layer`, `county_fips` | Check federal parcel data by coordinates or U.S. place. For electric utility rates alone, set layer to utility and supply the five-digit county_fips. |
 | `get_land_atlas` | `state`, `include_counties` | Get land benchmarks and active public-agency supply at query time, optionally filtered by two-letter state. Published price summaries are dated snapshots. |
+| `get_land_report_pricing` | None | Get a link for the optional $20 parcel report. The buyer reviews the total and pays on the website. |
 
 ---
 

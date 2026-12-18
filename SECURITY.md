@@ -13,4 +13,6 @@ Please include reproduction steps, affected endpoint or file path, and potential
 
 - **Declarative remote MCP manifests:** This repository publishes declarative manifests (`server.json`, `.mcp.json`, `mcp.json`, plugin manifests, and Markdown Agent Skills) pointing to `https://landosaur.com/api/mcp/`.
 - **Zero-auth public MCP endpoint:** Read and tool calls on this endpoint do not require an API key or account credentials.
-- **Privacy Policy:** [https://github.com/FlicLabs/landosaur-mcp/blob/main/SECURITY.md](https://github.com/FlicLabs/landosaur-mcp/blob/main/SECURITY.md)
+- Anyone with a shared draft link can read and edit it. Keep it private and get the landowner’s approval before sharing or saving.
+- The report pricing tool takes no arguments. Enter parcel and contact details on Landosaur. A random reference can connect a report link to a paid order.
+- Usage counts include method, tool, a broad client category, timing and error status. They exclude tool arguments, results, draft links and raw client identifiers.

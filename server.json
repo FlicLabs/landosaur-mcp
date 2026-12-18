@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/landosaur",
-  "title": "Landosaur — U.S. Public-Agency Land Map, Parcel X-Ray & Atlas MCP",
-  "description": "Zero-auth land MCP: search public-agency parcels, federal Parcel X-Ray & USDA land benchmarks.",
-  "version": "1.0.0",
-  "websiteUrl": "https://landosaur.com",
+  "title": "Landosaur MCP · Land search, parcel checks and shared drafts",
+  "description": "Search land, check parcels and draft listings for free. Optional parcel report for $20 once.",
+  "version": "1.16.0",
+  "websiteUrl": "https://landosaur.com/data/#developer-tools",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/FlicLabs/landosaur-mcp/main/assets/icon.png",
